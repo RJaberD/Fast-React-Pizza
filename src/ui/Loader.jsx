@@ -1,0 +1,9 @@
+function Loader() {
+  return (
+    <div className="absolute inset-0 z-50 flex items-center justify-center bg-slate-700/70 backdrop-blur-sm">
+      <div className="loader m-auto"></div>
+    </div>
+  );
+}
+
+export default Loader;
