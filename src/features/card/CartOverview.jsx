@@ -13,7 +13,9 @@ function CartOverview() {
         <span>{totalCartQuantity} pizzas</span>
         <span>{formatCurrency(TotalCartPrice)}$</span>
       </p>
-      <Link to="/cart">Open cart &rarr;</Link>
+      <div className="rounded-3xl bg-lime-500 p-2 text-slate-800">
+        <Link to="/cart">Open cart &rarr;</Link>
+      </div>
     </div>
   );
 }
