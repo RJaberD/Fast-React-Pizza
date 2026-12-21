@@ -17,7 +17,7 @@ function Searchorder() {
         placeholder="Search Order #"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        className="w-28 rounded-full bg-lime-100 px-3 py-1 text-sm transition-all duration-300 placeholder:text-slate-800 focus:outline-none focus:ring focus:ring-lime-600 focus:ring-opacity-50 sm:w-64 sm:focus:w-72"
+        className="w-28 rounded-full bg-lime-100 px-3 py-1 text-sm transition-all duration-300 placeholder:text-xs placeholder:text-slate-800 focus:outline-none focus:ring focus:ring-lime-600 focus:ring-opacity-50 sm:w-64 sm:focus:w-72"
       ></input>
     </form>
   );

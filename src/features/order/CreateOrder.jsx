@@ -111,7 +111,7 @@ function CreateOrder() {
           </div>
 
           {!position.latiude && !position.longitude && (
-            <span className="absolute right-1 top-1">
+            <span className="md:top[0px] absolute right-1 top-[35px] sm:top-[5px]">
               <Button
                 disabled={isLoadingAddress || isLoadingAddress}
                 type="small"
